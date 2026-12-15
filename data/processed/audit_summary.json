@@ -1,0 +1,762 @@
+{
+  "num_files": 6,
+  "total_rows": 30929,
+  "total_trips": 40,
+  "total_zero_sum_labels": 0,
+  "total_negative_labels": 0,
+  "total_nan_allowed_inputs": 0,
+  "total_sum_not_one": 259,
+  "total_ambiguous_ties": 11,
+  "total_soft_mixed": 29849,
+  "total_hard_counts": [
+    22929,
+    2899,
+    5090
+  ],
+  "drivers": {
+    "D1": {
+      "file": "D1_merged.csv",
+      "n_rows": 4799,
+      "n_trips": 7,
+      "nan_allowed_inputs": 0,
+      "dt_median_sec": 1.0,
+      "dt_mean_sec": 0.9999791318864776,
+      "dt_p95_sec": 1.074499999999993,
+      "sampling_hz_approx": 1.0,
+      "zero_sum_labels": 0,
+      "negative_labels": 0,
+      "sum_not_one_valid": 0,
+      "ambiguous_ties": 2,
+      "soft_mixed_rows": 4775,
+      "soft_entropy_mean": 0.6495822291927099,
+      "soft_entropy_p90": 0.8642870513897971,
+      "hard_counts_no_ties": [
+        3761,
+        478,
+        558
+      ],
+      "trips": [
+        {
+          "trip_id": 0,
+          "n_rows": 623,
+          "duration_sec": 622.0,
+          "speed_median": 95.4,
+          "speed_mean": 96.2817014446228,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            620,
+            0,
+            3
+          ]
+        },
+        {
+          "trip_id": 1,
+          "n_rows": 626,
+          "duration_sec": 624.96,
+          "speed_median": 93.5,
+          "speed_mean": 92.96501597444089,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            626,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 2,
+          "n_rows": 863,
+          "duration_sec": 861.97,
+          "speed_median": 112.0,
+          "speed_mean": 107.39860950173812,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            843,
+            20,
+            0
+          ]
+        },
+        {
+          "trip_id": 3,
+          "n_rows": 736,
+          "duration_sec": 734.99,
+          "speed_median": 131.5,
+          "speed_mean": 120.1873641304348,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            632,
+            0,
+            104
+          ]
+        },
+        {
+          "trip_id": 4,
+          "n_rows": 938,
+          "duration_sec": 936.99,
+          "speed_median": 98.25,
+          "speed_mean": 97.21855010660981,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 1,
+          "hard_counts": [
+            563,
+            374,
+            0
+          ]
+        },
+        {
+          "trip_id": 5,
+          "n_rows": 514,
+          "duration_sec": 512.9599999999999,
+          "speed_median": 114.7,
+          "speed_mean": 112.15505836575875,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 1,
+          "hard_counts": [
+            62,
+            0,
+            451
+          ]
+        },
+        {
+          "trip_id": 6,
+          "n_rows": 499,
+          "duration_sec": 498.03,
+          "speed_median": 95.9,
+          "speed_mean": 96.09859719438879,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            415,
+            84,
+            0
+          ]
+        }
+      ]
+    },
+    "D2": {
+      "file": "D2_merged.csv",
+      "n_rows": 5267,
+      "n_trips": 7,
+      "nan_allowed_inputs": 0,
+      "dt_median_sec": 1.0,
+      "dt_mean_sec": 0.9999866920152092,
+      "dt_p95_sec": 1.0699999999999932,
+      "sampling_hz_approx": 1.0,
+      "zero_sum_labels": 0,
+      "negative_labels": 0,
+      "sum_not_one_valid": 64,
+      "ambiguous_ties": 2,
+      "soft_mixed_rows": 5255,
+      "soft_entropy_mean": 0.6294383172287871,
+      "soft_entropy_p90": 0.8643220519313131,
+      "hard_counts_no_ties": [
+        3607,
+        448,
+        1210
+      ],
+      "trips": [
+        {
+          "trip_id": 0,
+          "n_rows": 639,
+          "duration_sec": 637.99,
+          "speed_median": 93.0,
+          "speed_mean": 92.01580594679186,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            639,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 1,
+          "n_rows": 678,
+          "duration_sec": 677.02,
+          "speed_median": 89.7,
+          "speed_mean": 88.17241887905605,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            678,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 2,
+          "n_rows": 932,
+          "duration_sec": 930.99,
+          "speed_median": 104.65,
+          "speed_mean": 98.97789699570815,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            885,
+            0,
+            47
+          ]
+        },
+        {
+          "trip_id": 3,
+          "n_rows": 853,
+          "duration_sec": 851.9399999999999,
+          "speed_median": 112.0,
+          "speed_mean": 107.91230949589684,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            184,
+            47,
+            622
+          ]
+        },
+        {
+          "trip_id": 4,
+          "n_rows": 926,
+          "duration_sec": 925.0,
+          "speed_median": 102.9,
+          "speed_mean": 98.79362850971923,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            673,
+            253,
+            0
+          ]
+        },
+        {
+          "trip_id": 5,
+          "n_rows": 605,
+          "duration_sec": 604.01,
+          "speed_median": 96.4,
+          "speed_mean": 96.08198347107438,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            77,
+            0,
+            528
+          ]
+        },
+        {
+          "trip_id": 6,
+          "n_rows": 634,
+          "duration_sec": 632.98,
+          "speed_median": 90.4,
+          "speed_mean": 91.39984227129338,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 2,
+          "hard_counts": [
+            471,
+            148,
+            13
+          ]
+        }
+      ]
+    },
+    "D3": {
+      "file": "D3_merged.csv",
+      "n_rows": 5399,
+      "n_trips": 7,
+      "nan_allowed_inputs": 0,
+      "dt_median_sec": 1.0,
+      "dt_mean_sec": 1.001635756676558,
+      "dt_p95_sec": 1.0699999999999363,
+      "sampling_hz_approx": 1.0,
+      "zero_sum_labels": 0,
+      "negative_labels": 0,
+      "sum_not_one_valid": 11,
+      "ambiguous_ties": 1,
+      "soft_mixed_rows": 5358,
+      "soft_entropy_mean": 0.6478546565175495,
+      "soft_entropy_p90": 0.8721269250108599,
+      "hard_counts_no_ties": [
+        3941,
+        695,
+        762
+      ],
+      "trips": [
+        {
+          "trip_id": 0,
+          "n_rows": 684,
+          "duration_sec": 682.9799999999999,
+          "speed_median": 87.8,
+          "speed_mean": 85.55,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            684,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 1,
+          "n_rows": 661,
+          "duration_sec": 660.0,
+          "speed_median": 88.7,
+          "speed_mean": 89.54916792738275,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            601,
+            60,
+            0
+          ]
+        },
+        {
+          "trip_id": 2,
+          "n_rows": 905,
+          "duration_sec": 913.01,
+          "speed_median": 110.9,
+          "speed_mean": 101.34563535911603,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            872,
+            33,
+            0
+          ]
+        },
+        {
+          "trip_id": 3,
+          "n_rows": 829,
+          "duration_sec": 827.95,
+          "speed_median": 115.1,
+          "speed_mean": 110.62074788902291,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 1,
+          "hard_counts": [
+            527,
+            0,
+            301
+          ]
+        },
+        {
+          "trip_id": 4,
+          "n_rows": 1006,
+          "duration_sec": 1004.9399999999999,
+          "speed_median": 94.7,
+          "speed_mean": 91.64771371769385,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            495,
+            501,
+            10
+          ]
+        },
+        {
+          "trip_id": 5,
+          "n_rows": 665,
+          "duration_sec": 663.9599999999999,
+          "speed_median": 89.1,
+          "speed_mean": 87.51984962406014,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            214,
+            0,
+            451
+          ]
+        },
+        {
+          "trip_id": 6,
+          "n_rows": 649,
+          "duration_sec": 647.9799999999999,
+          "speed_median": 92.5,
+          "speed_mean": 92.00539291217257,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            548,
+            101,
+            0
+          ]
+        }
+      ]
+    },
+    "D4": {
+      "file": "D4_merged.csv",
+      "n_rows": 5648,
+      "n_trips": 7,
+      "nan_allowed_inputs": 0,
+      "dt_median_sec": 1.0,
+      "dt_mean_sec": 1.0000177273533062,
+      "dt_p95_sec": 1.0799999999999983,
+      "sampling_hz_approx": 1.0,
+      "zero_sum_labels": 0,
+      "negative_labels": 0,
+      "sum_not_one_valid": 41,
+      "ambiguous_ties": 0,
+      "soft_mixed_rows": 5321,
+      "soft_entropy_mean": 0.5038724859642837,
+      "soft_entropy_p90": 0.8056419346418063,
+      "hard_counts_no_ties": [
+        4253,
+        421,
+        974
+      ],
+      "trips": [
+        {
+          "trip_id": 0,
+          "n_rows": 714,
+          "duration_sec": 712.99,
+          "speed_median": 82.8,
+          "speed_mean": 82.3278711484594,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            714,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 1,
+          "n_rows": 679,
+          "duration_sec": 677.99,
+          "speed_median": 88.3,
+          "speed_mean": 87.67673048600884,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            679,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 2,
+          "n_rows": 992,
+          "duration_sec": 991.02,
+          "speed_median": 97.55,
+          "speed_mean": 91.70322580645161,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            992,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 3,
+          "n_rows": 932,
+          "duration_sec": 931.11,
+          "speed_median": 101.25,
+          "speed_mean": 98.08336909871244,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            359,
+            58,
+            515
+          ]
+        },
+        {
+          "trip_id": 4,
+          "n_rows": 1024,
+          "duration_sec": 1023.0099999999999,
+          "speed_median": 90.3,
+          "speed_mean": 88.303125,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            702,
+            261,
+            61
+          ]
+        },
+        {
+          "trip_id": 5,
+          "n_rows": 626,
+          "duration_sec": 624.99,
+          "speed_median": 88.7,
+          "speed_mean": 89.75686900958468,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            228,
+            0,
+            398
+          ]
+        },
+        {
+          "trip_id": 6,
+          "n_rows": 681,
+          "duration_sec": 679.99,
+          "speed_median": 87.9,
+          "speed_mean": 87.48237885462555,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            579,
+            102,
+            0
+          ]
+        }
+      ]
+    },
+    "D5": {
+      "file": "D5_merged.csv",
+      "n_rows": 5292,
+      "n_trips": 7,
+      "nan_allowed_inputs": 0,
+      "dt_median_sec": 1.0,
+      "dt_mean_sec": 0.9999943235572375,
+      "dt_p95_sec": 1.0600000000000591,
+      "sampling_hz_approx": 1.0,
+      "zero_sum_labels": 0,
+      "negative_labels": 0,
+      "sum_not_one_valid": 83,
+      "ambiguous_ties": 5,
+      "soft_mixed_rows": 5166,
+      "soft_entropy_mean": 0.5469042945481598,
+      "soft_entropy_p90": 0.8218011019582252,
+      "hard_counts_no_ties": [
+        3803,
+        381,
+        1103
+      ],
+      "trips": [
+        {
+          "trip_id": 0,
+          "n_rows": 685,
+          "duration_sec": 684.04,
+          "speed_median": 84.3,
+          "speed_mean": 84.80642335766423,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            628,
+            0,
+            57
+          ]
+        },
+        {
+          "trip_id": 1,
+          "n_rows": 682,
+          "duration_sec": 680.99,
+          "speed_median": 87.8,
+          "speed_mean": 87.40865102639296,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            678,
+            1,
+            3
+          ]
+        },
+        {
+          "trip_id": 2,
+          "n_rows": 920,
+          "duration_sec": 918.93,
+          "speed_median": 101.6,
+          "speed_mean": 99.44684782608697,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            861,
+            0,
+            59
+          ]
+        },
+        {
+          "trip_id": 3,
+          "n_rows": 794,
+          "duration_sec": 792.95,
+          "speed_median": 119.15,
+          "speed_mean": 114.57279596977331,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 4,
+          "hard_counts": [
+            250,
+            0,
+            540
+          ]
+        },
+        {
+          "trip_id": 4,
+          "n_rows": 1090,
+          "duration_sec": 1089.07,
+          "speed_median": 84.0,
+          "speed_mean": 83.25614678899083,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            761,
+            276,
+            53
+          ]
+        },
+        {
+          "trip_id": 5,
+          "n_rows": 426,
+          "duration_sec": 424.98,
+          "speed_median": 93.7,
+          "speed_mean": 100.52464788732394,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            91,
+            0,
+            335
+          ]
+        },
+        {
+          "trip_id": 6,
+          "n_rows": 695,
+          "duration_sec": 694.01,
+          "speed_median": 84.0,
+          "speed_mean": 84.32517985611511,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 1,
+          "hard_counts": [
+            534,
+            104,
+            56
+          ]
+        }
+      ]
+    },
+    "D6": {
+      "file": "D6_merged.csv",
+      "n_rows": 4524,
+      "n_trips": 5,
+      "nan_allowed_inputs": 0,
+      "dt_median_sec": 1.0,
+      "dt_mean_sec": 0.998211993803939,
+      "dt_p95_sec": 1.060000000000008,
+      "sampling_hz_approx": 1.0,
+      "zero_sum_labels": 0,
+      "negative_labels": 0,
+      "sum_not_one_valid": 60,
+      "ambiguous_ties": 1,
+      "soft_mixed_rows": 3974,
+      "soft_entropy_mean": 0.4493955340246031,
+      "soft_entropy_p90": 0.7522979237618467,
+      "hard_counts_no_ties": [
+        3564,
+        476,
+        483
+      ],
+      "trips": [
+        {
+          "trip_id": 0,
+          "n_rows": 784,
+          "duration_sec": 782.9000000000001,
+          "speed_median": 76.45,
+          "speed_mean": 75.64043367346939,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            784,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 1,
+          "n_rows": 1021,
+          "duration_sec": 1020.94,
+          "speed_median": 91.0,
+          "speed_mean": 89.87277179236044,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            1021,
+            0,
+            0
+          ]
+        },
+        {
+          "trip_id": 2,
+          "n_rows": 914,
+          "duration_sec": 913.0,
+          "speed_median": 102.7,
+          "speed_mean": 101.22297592997812,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 1,
+          "hard_counts": [
+            485,
+            0,
+            428
+          ]
+        },
+        {
+          "trip_id": 3,
+          "n_rows": 1078,
+          "duration_sec": 1068.05,
+          "speed_median": 86.95,
+          "speed_mean": 84.08562152133581,
+          "road_mode": "motorway",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            678,
+            345,
+            55
+          ]
+        },
+        {
+          "trip_id": 4,
+          "n_rows": 727,
+          "duration_sec": 726.03,
+          "speed_median": 79.9,
+          "speed_mean": 80.18899587345254,
+          "road_mode": "primary",
+          "zero_sum_rows": 0,
+          "tie_rows": 0,
+          "hard_counts": [
+            596,
+            131,
+            0
+          ]
+        }
+      ]
+    }
+  }
+}
